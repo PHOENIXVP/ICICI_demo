@@ -1,0 +1,91 @@
+* {
+  font-family: "Mulish";
+}
+
+/* h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  color: #282828;
+} */
+.line-clamp {
+  display: -webkit-box;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+}
+
+.line-clamp-2 {
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.line-clamp-1 {
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+}
+.slick-dots li {
+  display: inline-flex;
+  justify-content: center;
+}
+.slick-dots li button {
+  width: auto;
+  height: auto;
+  padding: 0px;
+}
+
+.slick-dots li button:before {
+  position: static;
+  display: block;
+  content: " ";
+  opacity: 1;
+  background: #eaeaea;
+  border-radius: 50rem;
+  height: 10px;
+  width: 10px;
+  transition: all ease 0.5s;
+}
+.slick-dots li:hover button:before {
+  background-color: #f58320a8;
+}
+.slick-dots li.slick-active button:before {
+  opacity: 1;
+  background-color: #f58220;
+  width: 20px;
+}
+
+.slick-slider.slick-initialized {
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 5%;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  content: none;
+}
+.slick-prev,
+.slick-next {
+  height: auto;
+  width: auto;
+  position: static;
+  transform: none;
+}
+
+@media screen and (max-width: 767px) {
+  .slick-arrow.slick-next,
+  .slick-arrow.slick-prev {
+    position: absolute;
+    z-index: 2;
+  }
+  .slick-prev {
+    left: -20px;
+  }
+  .slick-next {
+    right: -20px;
+  }
+}
